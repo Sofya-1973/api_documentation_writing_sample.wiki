@@ -1,0 +1,17 @@
+Welcome to the api_documentation_writing_sample wiki! This is my technical writing portfolio.
+
+# Sample Stripe API Documentation
+## Introduction
+-> what is Stripe; What's this API all about; is it REST API;Use this API for... finance management of online stores...
+## How to Connect to the Stripe API
+-> explain
+...To connect to the Stripe API, you need to use the https://api.stripe.com base URL.
+You also need to register for an account on stripe.com, to be able to get full access...
+
+## How to Authenticato to the Stripe API
+go there... do that... obtain the API key
+Stripe API supports the following types of authentication:
+-bearer token
+give an example how it may look like:....
+
+## Requests and Responses of the stripe API
