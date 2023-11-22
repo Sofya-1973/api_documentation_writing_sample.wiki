@@ -15,3 +15,19 @@ Stripe API supports the following types of authentication:
 give an example how it may look like:....
 
 ## Requests and Responses of the stripe API
+what are the requests you can use...
+what are the responses...
+
+## Functionality
+what you can do with this particular API
+
+As a developer using the stripe API you can:
+- check balance on a credit card (enough for portfolio)
+....
+
+
+
+
+
+
+
