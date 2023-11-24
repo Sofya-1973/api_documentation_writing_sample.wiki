@@ -38,8 +38,11 @@ End-point for this operation
 Response will return standard codes:
 
 Response Code 200 OK
+Response Code 400 Bad request - when incorrect syntax is used
+(в Postman в неправильном респонсе будет ссылка на описание ошибок "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown", нужно ее использовать для документации)
 
 { "object": "balance", "available": [ { "amount": 0, "currency": "usd", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "usd", "source_types": { "card": 0 } } ] }
 
-
+#### Parameters
+parameter1 - this is when you should use it; type: optional/mandatory; do we have prefixed values; enter the example...
 
