@@ -35,9 +35,11 @@ End-point for this operation
 
 `{{baseUrl}}/v1/balance`
 
+Response will return standard codes:
 
+Response Code 200 OK
 
-
+{ "object": "balance", "available": [ { "amount": 0, "currency": "usd", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "usd", "source_types": { "card": 0 } } ] }
 
 
 
