@@ -8,7 +8,7 @@ Welcome to the api_documentation_writing_sample wiki! This is my technical writi
 ...To connect to the Stripe API, you need to use the https://api.stripe.com base URL.
 You also need to register for an account on stripe.com, to be able to get full access...
 
-## How to Authenticato to the Stripe API
+## How to Authenticate to the Stripe API
 go there... do that... obtain the API key
 Stripe API supports the following types of authentication:
 -bearer token
